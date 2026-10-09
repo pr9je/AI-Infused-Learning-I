@@ -117,7 +117,7 @@ This repository is part of my ongoing learning journey in AI and Machine Learnin
 
 **Mitesh Prajapati**
 
-MSc in Artificial Intelligence and Machine Learning
+MS in Artificial Intelligence and Machine Learning
 
 GitHub: https://github.com/pr9je
 
